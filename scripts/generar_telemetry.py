@@ -10,17 +10,22 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 APPS_PRODUCCION = [
     {
         "nombre": "NIDS IA · Centro de Operaciones (SOC)",
-        "motor": "Random Forest + Isolation Forest",
+        "motor": "Random Forest + Isolation Forest (Zero-Day)",
         "url": "https://detector-intrusiones.streamlit.app",
     },
     {
+        "nombre": "Predictor AIOps de Hardware y Discos",
+        "motor": "Gradient Boosting + Telemetría S.M.A.R.T.",
+        "url": "https://predictor-fallos-aiops.streamlit.app",
+    },
+    {
         "nombre": "Asistente Semántico Multi-PDF (384D)",
-        "motor": "Transformer MiniLM + Similitud Coseno",
+        "motor": "Transformer MiniLM + Similitud Coseno + MMR",
         "url": "https://asistente-estudio.streamlit.app",
     },
     {
         "nombre": "Escudo Anti-Phishing Híbrido (XAI)",
-        "motor": "FeatureUnion + Regresión Logística",
+        "motor": "FeatureUnion TF-IDF + Auditoría URL Regex",
         "url": "https://detector-estafas.streamlit.app",
     },
 ]
@@ -30,7 +35,7 @@ def comprobar_app(url):
     inicio = time.perf_counter()
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (SOC-Telemetry-Monitor/2.0)"},
+        headers={"User-Agent": "Mozilla/5.0 (SOC-Telemetry-Monitor/3.0)"},
     )
     try:
         with urllib.request.urlopen(req, timeout=12) as resp:
@@ -68,7 +73,7 @@ def obtener_datos_github():
         estrellas = sum(repo.get("stargazers_count", 0) for repo in repos_data)
         return repos_publicos, estrellas
     except Exception:
-        return 4, 0
+        return 5, 0
 
 
 def construir_header_svg():
@@ -120,83 +125,76 @@ def construir_header_svg():
   <rect width="1000" height="240" rx="14" fill="url(#cyberGrid)" />
   <rect x="2" y="2" width="996" height="236" rx="13" fill="none" stroke="url(#cyanGrad)" stroke-width="1.5" opacity="0.7" />
 
-  <!-- Haz de escaneo animado -->
   <rect class="scanner" x="0" y="0" width="1000" height="36" fill="url(#scanBeam)" />
 
-  <!-- Esquinas tácticas HUD -->
   <path d="M 22 45 L 22 22 L 55 22" fill="none" stroke="#00F5D4" stroke-width="2.5" />
   <path d="M 978 45 L 978 22 L 945 22" fill="none" stroke="#00F5D4" stroke-width="2.5" />
   <path d="M 22 195 L 22 218 L 55 218" fill="none" stroke="#9B5DE5" stroke-width="2.5" />
   <path d="M 978 195 L 978 218 L 945 218" fill="none" stroke="#9B5DE5" stroke-width="2.5" />
 
-  <!-- Nodos laterales decorativos -->
   <circle class="node" cx="75" cy="120" r="5" fill="#00F5D4" filter="url(#neonGlow)" />
   <line x1="82" y1="120" x2="155" y2="120" stroke="#00F5D4" stroke-width="1" stroke-dasharray="4 4" opacity="0.6" />
   <circle class="node" cx="925" cy="120" r="5" fill="#9B5DE5" filter="url(#neonGlow)" />
   <line x1="845" y1="120" x2="918" y2="120" stroke="#9B5DE5" stroke-width="1" stroke-dasharray="4 4" opacity="0.6" />
 
-  <!-- Textos centrales -->
-  <text x="500" y="54" text-anchor="middle" class="tag">[ SYSTEM :: AI_SECURITY_OPERATIONS_CENTER // SMR_NETWORKING ]</text>
+  <text x="500" y="54" text-anchor="middle" class="tag">[ SYSTEM :: AI_SECURITY_&_INFRASTRUCTURE_CENTER // SMR_NETWORKING ]</text>
   <text x="500" y="122" text-anchor="middle" class="title" filter="url(#neonGlow)">HUGOOOGARC</text>
   <line x1="250" y1="142" x2="750" y2="142" stroke="url(#cyanGrad)" stroke-width="2" />
-  <text x="500" y="174" text-anchor="middle" class="sub">CYBERSECURITY • APPLIED MACHINE LEARNING • DEEP LEARNING</text>
-  <text x="500" y="204" text-anchor="middle" class="tag">NIDS Forensics  |  Vector Embeddings 384D  |  Explainable AI (XAI)</text>
+  <text x="500" y="174" text-anchor="middle" class="sub">CYBERSECURITY • APPLIED MACHINE LEARNING • AIOPS INFRASTRUCTURE</text>
+  <text x="500" y="204" text-anchor="middle" class="tag">NIDS Forensics  |  AIOps S.M.A.R.T.  |  Transformers 384D  |  Explainable AI (XAI)</text>
 </svg>"""
 
 
 def construir_telemetry_svg(resultados_apps, repos_publicos, estrellas, fecha_utc):
     filas_svg = ""
-    y_pos = 108
+    y_pos = 104
 
     for idx, app in enumerate(resultados_apps):
-        delay = idx * 0.6
+        delay = idx * 0.5
         filas_svg += f"""
         <g transform="translate(30, {y_pos})">
-          <rect x="0" y="0" width="600" height="48" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-          <circle cx="22" cy="24" r="5" fill="{app['color']}">
+          <rect x="0" y="0" width="600" height="46" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+          <circle cx="22" cy="23" r="5" fill="{app['color']}">
             <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="{delay}s" repeatCount="indefinite" />
           </circle>
-          <text x="40" y="21" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">{app['nombre']}</text>
-          <text x="40" y="38" font-family="Consolas, monospace" font-size="11.5" fill="#94A3B8">{app['motor']}</text>
-          <rect x="445" y="11" width="140" height="26" rx="5" fill="#060913" stroke="{app['color']}" stroke-width="1" />
-          <text x="515" y="28" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="{app['color']}">{app['estado']} · {app['latencia']}</text>
+          <text x="40" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">{app['nombre']}</text>
+          <text x="40" y="36" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">{app['motor']}</text>
+          <rect x="445" y="10" width="140" height="26" rx="5" fill="#060913" stroke="{app['color']}" stroke-width="1" />
+          <text x="515" y="27" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="{app['color']}">{app['estado']} · {app['latencia']}</text>
         </g>
         """
-        y_pos += 58
+        y_pos += 54
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 305" width="100%" height="305">
-  <rect width="1000" height="305" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1.5" />
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 345" width="100%" height="345">
+  <rect width="1000" height="345" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1.5" />
 
-  <!-- Barra superior -->
   <path d="M 14 0 L 986 0 Q 1000 0 1000 14 L 1000 44 L 0 44 L 0 14 Q 0 0 14 0 Z" fill="#0F172A" />
   <circle cx="24" cy="22" r="5.5" fill="#FF5F56" />
   <circle cx="44" cy="22" r="5.5" fill="#FFBD2E" />
   <circle cx="64" cy="22" r="5.5" fill="#27C93F" />
-  <text x="90" y="27" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#00F5D4">SOC-TELEMETRY // LIVE PRODUCTION MONITOR</text>
+  <text x="90" y="27" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#00F5D4">SOC-TELEMETRY // LIVE PRODUCTION MONITOR (4 NODES)</text>
   <text x="970" y="27" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" fill="#64748B">LAST SCAN: {fecha_utc}</text>
 
-  <!-- Columna Izquierda: Estado en vivo de los 3 modelos -->
-  <text x="32" y="84" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E2E8F0">📡 SERVICIOS DE IA DESPLEGADOS (STREAMLIT CLOUD)</text>
+  <text x="32" y="82" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E2E8F0">📡 SERVICIOS DE IA EN PRODUCCIÓN (STREAMLIT CLOUD)</text>
   {filas_svg}
 
-  <!-- Columna Derecha: Métricas de Ingeniería -->
-  <text x="660" y="84" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E2E8F0">🧠 MÉTRICAS DE ARQUITECTURA</text>
+  <text x="660" y="82" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E2E8F0">🧠 MÉTRICAS DE INGENIERÍA</text>
 
-  <rect x="660" y="108" width="150" height="76" rx="8" fill="#0F172A" stroke="#00F5D4" stroke-width="1" />
-  <text x="735" y="143" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#00F5D4">494,021</text>
-  <text x="735" y="166" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">FLUJOS TCP/IP NIDS</text>
+  <rect x="660" y="104" width="150" height="96" rx="8" fill="#0F172A" stroke="#00F5D4" stroke-width="1" />
+  <text x="735" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="800" fill="#00F5D4">494,021</text>
+  <text x="735" y="174" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">FLUJOS TCP/IP NIDS</text>
 
-  <rect x="822" y="108" width="148" height="76" rx="8" fill="#0F172A" stroke="#9B5DE5" stroke-width="1" />
-  <text x="896" y="143" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#9B5DE5">384D</text>
-  <text x="896" y="166" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">VECTORES TRANSFORMER</text>
+  <rect x="822" y="104" width="148" height="96" rx="8" fill="#0F172A" stroke="#9B5DE5" stroke-width="1" />
+  <text x="896" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="800" fill="#9B5DE5">384D</text>
+  <text x="896" y="174" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">VECTORES TRANSFORMER</text>
 
-  <rect x="660" y="196" width="150" height="76" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-  <text x="735" y="231" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#F8FAFC">{repos_publicos}</text>
-  <text x="735" y="254" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">REPOSITORIOS GITHUB</text>
+  <rect x="660" y="214" width="150" height="96" rx="8" fill="#0F172A" stroke="#00BBF9" stroke-width="1" />
+  <text x="735" y="258" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="800" fill="#00BBF9">10 S.M.A.R.T.</text>
+  <text x="735" y="284" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">SENSORES AIOPS CPD</text>
 
-  <rect x="822" y="196" width="148" height="76" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-  <text x="896" y="231" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#00BBF9">100%</text>
-  <text x="896" y="254" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">XAI EXPLICABLE</text>
+  <rect x="822" y="214" width="148" height="96" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+  <text x="896" y="258" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="800" fill="#F8FAFC">4 / 4</text>
+  <text x="896" y="284" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">MODELOS XAI ACTIVOS</text>
 </svg>"""
 
 
@@ -224,7 +222,7 @@ def main():
     with open("assets/soc_telemetry.svg", "w", encoding="utf-8") as f:
         f.write(construir_telemetry_svg(resultados, repos_pub, estrellas, ahora_utc))
 
-    print("SVGs de telemetría generados correctamente.")
+    print("SVGs de telemetría (4 nodos) generados correctamente.")
 
 
 if __name__ == "__main__":
