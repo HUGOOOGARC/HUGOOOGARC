@@ -1,75 +1,86 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,55:131B2E,100:00F5D4&height=210&section=header&text=HUGOOOGARC&fontSize=52&fontColor=00F5D4&animation=fadeIn&fontAlignY=36&desc=Ciberseguridad%20%7C%20Machine%20Learning%20%7C%20Sistemas%20y%20Redes&descAlignY=58&descSize=18&descColor=E2E8F0" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B0F19,50:131B2E,100:00F5D4&height=230&section=header&text=HUGOOOGARC&fontSize=56&fontColor=00F5D4&animation=fadeIn&fontAlignY=38&desc=AI%20Security%20Engineering%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Networking&descAlignY=62&descSize=17&descColor=E2E8F0" width="100%" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=750&lines=Construyendo+sistemas+de+IA+aplicada+a+Ciberseguridad;Machine+Learning+Supervisado%2C+No+Supervisado+y+Deep+Learning;Arquitecturas+de+Producci%C3%B3n+con+Python%2C+Scikit-learn+y+PyTorch;Administraci%C3%B3n+de+Sistemas+Microinform%C3%A1ticos+y+Redes+(SMR)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=820&lines=%5B+%5D+Inicializando+sistemas+de+IA+aplicada+a+Ciberseguridad...;%5BOK%5D+Machine+Learning+Supervisado%2C+No+Supervisado+y+Deep+Learning;%5BOK%5D+Detecci%C3%B3n+de+Intrusiones+(NIDS)+y+An%C3%A1lisis+Forense+TCP%2FIP;%5BOK%5D+Administraci%C3%B3n+de+Sistemas+Microinform%C3%A1ticos+y+Redes+(SMR)" alt="Typing SVG" />
   </a>
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=HUGOOOGARC&label=VISITAS+AL+PERFIL&color=00F5D4&style=for-the-badge" alt="Visitas" />
+  <img src="https://img.shields.io/badge/ESTADO-3_SISTEMAS_EN_PRODUCCI%C3%93N-0B0F19?style=for-the-badge&logo=statuspage&logoColor=00F5D4" alt="Estado" />
+  <img src="https://img.shields.io/badge/ENFOQUE-CIBERSEGURIDAD_%26_IA-0B0F19?style=for-the-badge&logo=kalilinux&logoColor=00F5D4" alt="Enfoque" />
 </div>
 
 <br/>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3.11+-0B0F19?style=for-the-badge&logo=python&logoColor=00F5D4" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-ML-0B0F19?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
-  <img src="https://img.shields.io/badge/PyTorch-Deep_Learning-0B0F19?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
-  <img src="https://img.shields.io/badge/Hugging_Face-Transformers-0B0F19?style=for-the-badge&logo=huggingface&logoColor=FFD21E" />
-  <img src="https://img.shields.io/badge/Streamlit-Cloud_Deploy-0B0F19?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" />
-  <img src="https://img.shields.io/badge/Plotly-Forensic_Data-0B0F19?style=for-the-badge&logo=plotly&logoColor=3F4F75" />
-</div>
+### 🖥️ Diagnóstico del Sistema (`hugooogarc@soc-ai`)
+
+```yaml
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  OPERADOR   : HUGOOOGARC                                                     │
+│  FORMACIÓN  : Sistemas Microinformáticos y Redes (SMR) · Ciberseguridad      │
+│  CORE       : Machine Learning Tabular, NLP Vectorial y Detección Zero-Day   │
+│  FILOSOFÍA  : IA Explicable (XAI) + Despliegue Real en la Nube (Zero-Cost)   │
+│  DESPLIEGUE : [●] NIDS SOC   [●] Asistente Transformer   [●] Escudo Phishing │
+└──────────────────────────────────────────────────────────────────────────────┘
+```
 
 ---
 
-### 👨‍💻 Sobre mí
-
-Estudiante de **Sistemas Microinformáticos y Redes (SMR)** especializado en la intersección entre **ciberseguridad defensiva**, **análisis de tráfico de red** e **inteligencia artificial aplicada**. Desarrollo y despliego modelos completos de Machine Learning y Deep Learning en producción, priorizando la **IA Explicable (XAI)**, el rendimiento en tiempo real y la utilidad práctica.
-
-* 🛡️ **Enfoque Técnico:** Detección de intrusiones en red (NIDS), análisis heurístico anti-phishing, búsqueda semántica vectorial y telemetría TCP/IP.
-* 🧠 **Arquitecturas:** Ensemble Learning (*Random Forest*, *Isolation Forest*), modelos lineales calibrados (*TF-IDF* híbrido) y redes neuronales *Transformer* multilingües.
-* 🚀 **Despliegue Continuo:** Todos mis proyectos están entrenados, validados con métricas reales y publicados en la nube listos para probarse en vivo.
-
----
-
-### 🚀 Proyectos Destacados en Producción
+### 🚀 Ecosistema de Proyectos en Producción
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🛰️ NIDS IA · Centro de Operaciones (SOC)</h3>
-      <p><b>Detección de Intrusiones y Amenazas Zero-Day en Red</b></p>
-      <p>Sistema híbrido entrenado con <b>494.021 flujos reales TCP/IP</b> (KDD Cup 99) que combina aprendizaje supervisado y no supervisado para auditar tráfico de red en vivo y capturas CSV.</p>
+      <p>
+        <img src="https://img.shields.io/badge/●_ONLINE-0B0F19?style=flat-square&logoColor=00F5D4" />
+        <img src="https://img.shields.io/badge/494K_Flujos_TCP/IP-131B2E?style=flat-square" />
+        <img src="https://img.shields.io/badge/Motor_Dual_IA-131B2E?style=flat-square" />
+      </p>
+      <p>Plataforma de analítica forense de red que combina <b>Aprendizaje Supervisado y No Supervisado</b> para identificar ataques conocidos y anomalías <i>Zero-Day</i> en tiempo real.</p>
       <ul>
-        <li><b>Motor Dual:</b> <code>Random Forest</code> (firmas DoS, PortScan, Intrusión) + <code>Isolation Forest</code> (anomalías Zero-Day).</li>
-        <li><b>Analítica Forense:</b> Gráficos interactivos en Plotly, calibración dinámica de umbral y matriz de confusión XAI.</li>
+        <li><b>Arquitectura:</b> <code>Random Forest</code> (DoS, PortScan, Intrusión) + <code>Isolation Forest</code> (detección de anomalías sin firma).</li>
+        <li><b>Capacidades:</b> Inyección de cabeceras TCP/IP en vivo, auditoría masiva de logs CSV, matriz de confusión XAI y calibración dinámica de umbral.</li>
       </ul>
       <p>
-        <a href="https://detector-intrusiones.streamlit.app"><img src="https://img.shields.io/badge/🌐_Probar_App_en_Vivo-00F5D4?style=for-the-badge&logoColor=0B0F19" /></a>
-        <a href="https://github.com/HUGOOOGARC/detector-intrusiones-nids"><img src="https://img.shields.io/badge/Código_Fuente-131B2E?style=for-the-badge&logo=github&logoColor=white" /></a>
+        <a href="https://detector-intrusiones.streamlit.app"><img src="https://img.shields.io/badge/🌐_ABRIR_SOC_EN_VIVO-00F5D4?style=for-the-badge&logoColor=0B0F19" /></a>
+        <a href="https://github.com/HUGOOOGARC/detector-intrusiones-nids"><img src="https://img.shields.io/badge/REPO-131B2E?style=for-the-badge&logo=github&logoColor=white" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>📚 Asistente Semántico de Estudio IA</h3>
-      <p><b>Buscador Vectorial Multi-PDF con Deep Learning</b></p>
-      <p>Motor de comprensión documental basado en redes neuronales <b>Transformer</b> que proyecta apuntes y guías técnicas en un espacio vectorial denso de <b>384 dimensiones</b>.</p>
+      <p>
+        <img src="https://img.shields.io/badge/●_ONLINE-0B0F19?style=flat-square&logoColor=00F5D4" />
+        <img src="https://img.shields.io/badge/Deep_Learning_384D-131B2E?style=flat-square" />
+        <img src="https://img.shields.io/badge/Multi--PDF-131B2E?style=flat-square" />
+      </p>
+      <p>Motor de comprensión documental impulsado por redes neuronales <b>Transformer</b> multilingües que proyecta apuntes técnicos en un espacio vectorial denso.</p>
       <ul>
-        <li><b>Búsqueda por Significado:</b> Similitud del Coseno con segmentación inteligente por oraciones completas.</li>
-        <li><b>Estudio Activo:</b> Resúmenes extractivos sin redundancia (algoritmo <code>MMR</code>) y generador de exámenes tipo test con distractores semánticos.</li>
+        <li><b>Arquitectura:</b> <code>MiniLM-L12-v2</code> (PyTorch) + Similitud del Coseno + Algoritmo <code>MMR</code> (<i>Maximal Marginal Relevance</i>).</li>
+        <li><b>Capacidades:</b> Búsqueda por significado entre múltiples PDFs, resúmenes extractivos descargables y generador de exámenes con distractores semánticos.</li>
       </ul>
       <p>
-        <a href="https://asistente-estudio.streamlit.app"><img src="https://img.shields.io/badge/🌐_Probar_App_en_Vivo-00F5D4?style=for-the-badge&logoColor=0B0F19" /></a>
-        <a href="https://github.com/HUGOOOGARC/asistente-estudio-ia"><img src="https://img.shields.io/badge/Código_Fuente-131B2E?style=for-the-badge&logo=github&logoColor=white" /></a>
+        <a href="https://asistente-estudio.streamlit.app"><img src="https://img.shields.io/badge/🌐_ABRIR_ASISTENTE-00F5D4?style=for-the-badge&logoColor=0B0F19" /></a>
+        <a href="https://github.com/HUGOOOGARC/asistente-estudio-ia"><img src="https://img.shields.io/badge/REPO-131B2E?style=for-the-badge&logo=github&logoColor=white" /></a>
       </p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
       <h3>🛡️ Escudo Anti-Phishing Híbrido con IA Explicable (XAI)</h3>
-      <p><b>Detección Bilingüe de Fraude Digital y Auditoría Heurística de URLs</b></p>
-      <p>Combina un pipeline de <b>Regresión Logística balanceada</b> (con extracción híbrida <code>FeatureUnion</code> de n-gramas de palabras y subcadenas de caracteres) junto con un motor de expresiones regulares que audita acortadores ocultos, dominios de alto riesgo y suplantación de entidades (<i>Typosquatting</i>), desglosando en pantalla los pesos matemáticos (<code>coef_</code>) de cada palabra sospechosa.</p>
       <p>
-        <a href="https://detector-estafas.streamlit.app"><img src="https://img.shields.io/badge/🌐_Probar_App_en_Vivo-00F5D4?style=for-the-badge&logoColor=0B0F19" /></a>
-        <a href="https://github.com/HUGOOOGARC/detector-estafas"><img src="https://img.shields.io/badge/Código_Fuente-131B2E?style=for-the-badge&logo=github&logoColor=white" /></a>
+        <img src="https://img.shields.io/badge/●_ONLINE-0B0F19?style=flat-square&logoColor=00F5D4" />
+        <img src="https://img.shields.io/badge/Bilingüe_ES/EN-131B2E?style=flat-square" />
+        <img src="https://img.shields.io/badge/Auditoría_URL_Regex-131B2E?style=flat-square" />
+      </p>
+      <p>Sistema defensivo contra fraude digital (<i>smishing</i> y <i>phishing</i>) que une un clasificador de <b>Regresión Logística calibrada</b> con extracción híbrida <code>FeatureUnion</code> (n-gramas de palabras + subcadenas de caracteres) y un motor determinista de inspección de enlaces que detecta acortadores ocultos, dominios de alto riesgo y suplantación de identidad (<i>Typosquatting</i>), revelando los pesos matemáticos (<code>coef_</code>) de cada alerta.</p>
+      <p>
+        <a href="https://detector-estafas.streamlit.app"><img src="https://img.shields.io/badge/🌐_PROBAR_ESCUDO_ANTI--PHISHING-00F5D4?style=for-the-badge&logoColor=0B0F19" /></a>
+        <a href="https://github.com/HUGOOOGARC/detector-estafas"><img src="https://img.shields.io/badge/CÓDIGO_FUENTE-131B2E?style=for-the-badge&logo=github&logoColor=white" /></a>
       </p>
     </td>
   </tr>
@@ -77,15 +88,39 @@ Estudiante de **Sistemas Microinformáticos y Redes (SMR)** especializado en la 
 
 ---
 
-### 📊 Actividad y Métricas en GitHub
+### 🛠️ Stack Tecnológico por Dominio
+
+<div align="center">
+
+| Dominio | Herramientas y Frameworks |
+| :--- | :--- |
+| **Machine Learning & Deep Learning** | ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-0B0F19?style=for-the-badge&logo=scikitlearn&logoColor=F7931E) ![PyTorch](https://img.shields.io/badge/PyTorch-0B0F19?style=for-the-badge&logo=pytorch&logoColor=EE4C2C) ![HuggingFace](https://img.shields.io/badge/Transformers-0B0F19?style=for-the-badge&logo=huggingface&logoColor=FFD21E) |
+| **Ciencia de Datos & Visualización** | ![Python](https://img.shields.io/badge/Python-0B0F19?style=for-the-badge&logo=python&logoColor=00F5D4) ![Pandas](https://img.shields.io/badge/Pandas-0B0F19?style=for-the-badge&logo=pandas&logoColor=150458) ![NumPy](https://img.shields.io/badge/NumPy-0B0F19?style=for-the-badge&logo=numpy&logoColor=013243) ![Plotly](https://img.shields.io/badge/Plotly-0B0F19?style=for-the-badge&logo=plotly&logoColor=3F4F75) |
+| **Sistemas, Redes & Despliegue** | ![Linux](https://img.shields.io/badge/Linux-0B0F19?style=for-the-badge&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-0B0F19?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0B0F19?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![Streamlit](https://img.shields.io/badge/Streamlit_Cloud-0B0F19?style=for-the-badge&logo=streamlit&logoColor=FF4B4B) |
+
+</div>
+
+---
+
+### 📊 Telemetría y Actividad en GitHub
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=HUGOOOGARC&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0F19&title_color=00F5D4&icon_color=00F5D4&text_color=E2E8F0&locale=es" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HUGOOOGARC&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0F19&title_color=00F5D4&text_color=E2E8F0&locale=es" />
+  <img height="175" src="https://streak-stats.demolab.com?user=HUGOOOGARC&theme=tokyonight&hide_border=true&background=0B0F19&ring=00F5D4&fire=00F5D4&currStreakLabel=00F5D4&sideLabels=E2E8F0&dates=94A3B8&locale=es" />
 </div>
 
-<br/>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HUGOOOGARC&bg_color=0B0F19&color=00F5D4&line=00F5D4&point=FFFFFF&area=true&area_color=00F5D4&hide_border=true&custom_title=Frecuencia%20de%20Commits%20y%20Despliegues" width="96%" />
+</div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,45:131B2E,100:0B0F19&height=110&section=footer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HUGOOOGARC/HUGOOOGARC/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HUGOOOGARC/HUGOOOGARC/output/github-contribution-grid-snake.svg" />
+    <img alt="Animación de contribuciones" src="https://raw.githubusercontent.com/HUGOOOGARC/HUGOOOGARC/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:131B2E,100:0B0F19&height=115&section=footer" width="100%" />
 </div>
