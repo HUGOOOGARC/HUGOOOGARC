@@ -1,0 +1,59 @@
+name: SOC Telemetry & Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/**"
+      - ".github/workflows/**"
+
+jobs:
+  actualizar-telemetria-svg:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Ejecutar monitor de apps y renderizar SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generar_telemetry.py
+
+      - name: Guardar SVGs actualizados en main
+        run: |
+          git config user.name "SOC-Telemetry-Bot"
+          git config user.email "actions@github.com"
+          git add assets/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(soc): actualizar telemetría en vivo" && git push)
+
+  generar-serpiente-contribuciones:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generar SVG animado de contribuciones
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Publicar en rama output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
