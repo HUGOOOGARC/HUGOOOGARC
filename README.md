@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header_cyber.svg" alt="HUGOOOGARC Cyber-SOC Header" width="100%" />
+  <img src="https://raw.githubusercontent.com/HUGOOOGARC/HUGOOOGARC/main/assets/header_cyber.svg" alt="HUGOOOGARC Cyber-SOC Header" width="100%" />
 </div>
 
 <div align="center">
@@ -11,7 +11,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/soc_telemetry.svg" alt="SOC Live Telemetry Monitor" width="100%" />
+  <img src="https://raw.githubusercontent.com/HUGOOOGARC/HUGOOOGARC/main/assets/soc_telemetry.svg" alt="SOC Live Telemetry Monitor" width="100%" />
 </div>
 
 <br/>
