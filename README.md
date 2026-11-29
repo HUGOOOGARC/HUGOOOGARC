@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=800&color=00F5D4&center=true&vCenter=true&width=840&lines=%5B+%5D+Booting+AI+Security+Operations+Center...;%5BOK%5D+NIDS+Dual+Engine%3A+Random+Forest+%2B+Isolation+Forest+(Zero-Day);%5BOK%5D+Semantic+Search+Engine%3A+Multilingual+Transformer+384D;%5BOK%5D+Anti-Phishing+Shield%3A+Hybrid+TF-IDF+%2B+URL+Heuristics+(XAI)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=860&lines=%5B+%5D+Booting+AI+Security+%26+Infrastructure+Operations+Center...;%5BOK%5D+NIDS+Dual+Engine%3A+Random+Forest+%2B+Isolation+Forest+(Zero-Day);%5BOK%5D+AIOps+Predictive+Maintenance%3A+Gradient+Boosting+%2B+S.M.A.R.T.;%5BOK%5D+Semantic+Search+Engine%3A+Multilingual+Transformer+384D;%5BOK%5D+Anti-Phishing+Shield%3A+Hybrid+TF-IDF+%2B+URL+Heuristics+(XAI)" alt="Typing SVG" />
   </a>
 </div>
 
@@ -22,14 +22,14 @@
 ┌───────────────────────────────────────────────────────────────────────────────┐
 │  OPERADOR     : HUGOOOGARC                                                    │
 │  ESPECIALIDAD : Sistemas Microinformáticos y Redes (SMR) · Ciberseguridad     │
-│  INGENIERÍA   : Machine Learning Tabular, NLP Vectorial y Forense TCP/IP      │
+│  INGENIERÍA   : Machine Learning Tabular, NLP Vectorial y AIOps Hardware      │
 │  PRINCIPIO    : IA Explicable (XAI) — Sin cajas negras, desplegado en la nube │
 └───────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-### 🚀 Sistemas de IA en Producción (Arquitectura & Demo en Vivo)
+### 🚀 Ecosistema de Proyectos en Producción (Arquitectura & Demo en Vivo)
 
 <table>
   <tr>
@@ -54,6 +54,27 @@
       </details>
     </td>
     <td width="50%" valign="top">
+      <h3>🖥️ Predictor AIOps de Fallos Hardware</h3>
+      <p>Sistema de mantenimiento predictivo para centros de datos (CPD) basado en <b>Gradient Boosting</b> que analiza atributos <b>S.M.A.R.T.</b>, estrés térmico y latencia I/O para anticipar averías críticas en discos y nodos.</p>
+      <p>
+        <a href="https://predictor-fallos-aiops.streamlit.app"><img src="https://img.shields.io/badge/🌐_ABRIR_AIOPS_CPD-00F5D4?style=for-the-badge&logoColor=0B0F19" /></a>
+        <a href="https://github.com/HUGOOOGARC/predictor-fallos-aiops"><img src="https://img.shields.io/badge/CÓDIGO-131B2E?style=for-the-badge&logo=github&logoColor=white" /></a>
+      </p>
+      <details>
+        <summary><b>[+] Ver Pipeline Predictivo y Capacidades</b></summary>
+        <br/>
+        <pre>Sensores S.M.A.R.T. + Nodo ──► Ingeniería Física (Error, Degradación, Estrés)
+                                      └──► Gradient Boosting ──► Riesgo Fallo (15d)</pre>
+        <ul>
+          <li>Diagnóstico de nodo en vivo con 5 escenarios físicos y protocolo técnico SMR.</li>
+          <li>Auditoría masiva de flota de servidores con ranking Top 10 y órdenes CSV.</li>
+          <li>Calibración dinámica de umbral SLA y curva ROC-AUC de validación.</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>📚 Asistente Semántico Multi-PDF</h3>
       <p>Motor de recuperación de información impulsado por redes neuronales <b>Transformer</b> multilingües que proyecta documentos técnicos en un espacio vectorial denso de <b>384 dimensiones</b>.</p>
       <p>
@@ -74,21 +95,24 @@
         </ul>
       </details>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🛡️ Escudo Anti-Phishing Híbrido con IA Explicable (XAI)</h3>
-      <p>Sistema defensivo bilingüe (ES/EN) contra fraude digital (<i>smishing</i> y <i>phishing</i>) que une un clasificador de <b>Regresión Logística balanceada</b> con extracción híbrida <code>FeatureUnion</code> (n-gramas de palabras + subcadenas de caracteres) y un auditor heurístico de URLs con expresiones regulares.</p>
+    <td width="50%" valign="top">
+      <h3>🛡️ Escudo Anti-Phishing Híbrido (XAI)</h3>
+      <p>Sistema defensivo bilingüe (ES/EN) contra fraude digital (<i>smishing</i> y <i>phishing</i>) que une <b>Regresión Logística calibrada</b> con extracción híbrida <code>FeatureUnion</code> y auditoría heurística de URLs.</p>
       <p>
-        <a href="https://detector-estafas.streamlit.app"><img src="https://img.shields.io/badge/🌐_PROBAR_ESCUDO_ANTI--PHISHING-00F5D4?style=for-the-badge&logoColor=0B0F19" /></a>
-        <a href="https://github.com/HUGOOOGARC/detector-estafas"><img src="https://img.shields.io/badge/CÓDIGO_FUENTE-131B2E?style=for-the-badge&logo=github&logoColor=white" /></a>
+        <a href="https://detector-estafas.streamlit.app"><img src="https://img.shields.io/badge/🌐_PROBAR_ESCUDO-00F5D4?style=for-the-badge&logoColor=0B0F19" /></a>
+        <a href="https://github.com/HUGOOOGARC/detector-estafas"><img src="https://img.shields.io/badge/CÓDIGO-131B2E?style=for-the-badge&logo=github&logoColor=white" /></a>
       </p>
       <details>
         <summary><b>[+] Ver Arquitectura Híbrida XAI</b></summary>
         <br/>
-        <pre>Mensaje ──┬──► TF-IDF Híbrido (Palabras 1-2 + Caracteres 3-5) ──► Regresión Logística
-          ├──► Extracción de Pesos Internos (coef_) ────────────► Palabras clave de alerta
-          └──► Escáner Regex URLs ──────────────────────────────► Acortadores y Typosquatting</pre>
+        <pre>Mensaje ──┬──► TF-IDF Híbrido (Palabras + Caracteres) ──► Regresión Logística
+          ├──► Pesos Internos (coef_) ──────────────────► Palabras de alerta
+          └──► Escáner Regex URLs ──────────────────────► Typosquatting</pre>
+        <ul>
+          <li>Detección de evasión léxica mediante n-gramas de caracteres (3 a 5).</li>
+          <li>Inspección determinista de acortadores ocultos y dominios sospechosos.</li>
+          <li>Desglose visual transparente de los pesos matemáticos de cada decisión.</li>
+        </ul>
       </details>
     </td>
   </tr>
