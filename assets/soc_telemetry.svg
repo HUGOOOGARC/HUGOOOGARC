@@ -1,75 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 345" width="100%" height="345">
-  <rect width="1000" height="345" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 335" width="100%" height="335">
+  <rect width="1000" height="335" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="1.5" />
 
-  <path d="M 14 0 L 986 0 Q 1000 0 1000 14 L 1000 44 L 0 44 L 0 14 Q 0 0 14 0 Z" fill="#0F172A" />
-  <circle cx="24" cy="22" r="5.5" fill="#FF5F56" />
-  <circle cx="44" cy="22" r="5.5" fill="#FFBD2E" />
-  <circle cx="64" cy="22" r="5.5" fill="#27C93F" />
-  <text x="90" y="27" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#00F5D4">SOC-TELEMETRY // LIVE PRODUCTION MONITOR (4 NODES)</text>
-  <text x="970" y="27" text-anchor="end" font-family="Consolas, monospace" font-size="11.5" fill="#64748B">LAST SCAN: 2026-11-29 20:35 UTC</text>
+  <path d="M 14 0 L 986 0 Q 1000 0 1000 14 L 1000 42 L 0 42 L 0 14 Q 0 0 14 0 Z" fill="#0F172A" />
+  <circle cx="24" cy="21" r="5" fill="#FF5F56" />
+  <circle cx="44" cy="21" r="5" fill="#FFBD2E" />
+  <circle cx="64" cy="21" r="5" fill="#27C93F" />
+  <text x="90" y="26" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#00F5D4">SOC-TELEMETRY // LIVE PRODUCTION MONITOR (5 NODES)</text>
+  <text x="970" y="26" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#64748B">LAST SCAN: 2026-11-29 20:54 UTC</text>
 
-  <text x="32" y="82" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E2E8F0">📡 SERVICIOS DE IA EN PRODUCCIÓN (STREAMLIT CLOUD)</text>
+  <text x="32" y="66" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#E2E8F0">📡 SERVICIOS DE IA EN PRODUCCIÓN (STREAMLIT CLOUD)</text>
   
-        <g transform="translate(30, 104)">
-          <rect x="0" y="0" width="600" height="46" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-          <circle cx="22" cy="23" r="5" fill="#FFB703">
+        <g transform="translate(30, 78)">
+          <rect x="0" y="0" width="600" height="42" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+          <circle cx="20" cy="21" r="4.5" fill="#FFB703">
             <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="0.0s" repeatCount="indefinite" />
           </circle>
-          <text x="40" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">NIDS IA · Centro de Operaciones (SOC)</text>
-          <text x="40" y="36" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">Random Forest + Isolation Forest (Zero-Day)</text>
-          <rect x="445" y="10" width="140" height="26" rx="5" fill="#060913" stroke="#FFB703" stroke-width="1" />
-          <text x="515" y="27" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#FFB703">STANDBY · Cloud Sleep</text>
+          <text x="36" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">VisionEdge Spatial AI (Visión Artificial)</text>
+          <text x="36" y="33" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">YOLOv8 + ByteTrack + Mapas de Calor</text>
+          <rect x="445" y="8" width="140" height="26" rx="5" fill="#060913" stroke="#FFB703" stroke-width="1" />
+          <text x="515" y="25" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#FFB703">STANDBY · Cloud Sleep</text>
         </g>
         
-        <g transform="translate(30, 158)">
-          <rect x="0" y="0" width="600" height="46" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-          <circle cx="22" cy="23" r="5" fill="#FFB703">
-            <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="0.5s" repeatCount="indefinite" />
+        <g transform="translate(30, 126)">
+          <rect x="0" y="0" width="600" height="42" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+          <circle cx="20" cy="21" r="4.5" fill="#FFB703">
+            <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="0.4s" repeatCount="indefinite" />
           </circle>
-          <text x="40" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Predictor AIOps de Hardware y Discos</text>
-          <text x="40" y="36" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">Gradient Boosting + Telemetría S.M.A.R.T.</text>
-          <rect x="445" y="10" width="140" height="26" rx="5" fill="#060913" stroke="#FFB703" stroke-width="1" />
-          <text x="515" y="27" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#FFB703">STANDBY · Cloud Sleep</text>
+          <text x="36" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">NIDS IA · Centro de Operaciones (SOC)</text>
+          <text x="36" y="33" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">Random Forest + Isolation Forest (Zero-Day)</text>
+          <rect x="445" y="8" width="140" height="26" rx="5" fill="#060913" stroke="#FFB703" stroke-width="1" />
+          <text x="515" y="25" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#FFB703">STANDBY · Cloud Sleep</text>
         </g>
         
-        <g transform="translate(30, 212)">
-          <rect x="0" y="0" width="600" height="46" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-          <circle cx="22" cy="23" r="5" fill="#FFB703">
-            <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="1.0s" repeatCount="indefinite" />
+        <g transform="translate(30, 174)">
+          <rect x="0" y="0" width="600" height="42" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+          <circle cx="20" cy="21" r="4.5" fill="#FFB703">
+            <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="0.8s" repeatCount="indefinite" />
           </circle>
-          <text x="40" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Asistente Semántico Multi-PDF (384D)</text>
-          <text x="40" y="36" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">Transformer MiniLM + Similitud Coseno + MMR</text>
-          <rect x="445" y="10" width="140" height="26" rx="5" fill="#060913" stroke="#FFB703" stroke-width="1" />
-          <text x="515" y="27" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#FFB703">STANDBY · Cloud Sleep</text>
+          <text x="36" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Predictor AIOps de Hardware y Discos</text>
+          <text x="36" y="33" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">Gradient Boosting + Telemetría S.M.A.R.T.</text>
+          <rect x="445" y="8" width="140" height="26" rx="5" fill="#060913" stroke="#FFB703" stroke-width="1" />
+          <text x="515" y="25" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#FFB703">STANDBY · Cloud Sleep</text>
         </g>
         
-        <g transform="translate(30, 266)">
-          <rect x="0" y="0" width="600" height="46" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-          <circle cx="22" cy="23" r="5" fill="#FFB703">
-            <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="1.5s" repeatCount="indefinite" />
+        <g transform="translate(30, 222)">
+          <rect x="0" y="0" width="600" height="42" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+          <circle cx="20" cy="21" r="4.5" fill="#FFB703">
+            <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="1.2000000000000002s" repeatCount="indefinite" />
           </circle>
-          <text x="40" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Escudo Anti-Phishing Híbrido (XAI)</text>
-          <text x="40" y="36" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">FeatureUnion TF-IDF + Auditoría URL Regex</text>
-          <rect x="445" y="10" width="140" height="26" rx="5" fill="#060913" stroke="#FFB703" stroke-width="1" />
-          <text x="515" y="27" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#FFB703">STANDBY · Cloud Sleep</text>
+          <text x="36" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Asistente Semántico Multi-PDF (384D)</text>
+          <text x="36" y="33" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">Transformer MiniLM + Similitud Coseno + MMR</text>
+          <rect x="445" y="8" width="140" height="26" rx="5" fill="#060913" stroke="#FFB703" stroke-width="1" />
+          <text x="515" y="25" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#FFB703">STANDBY · Cloud Sleep</text>
+        </g>
+        
+        <g transform="translate(30, 270)">
+          <rect x="0" y="0" width="600" height="42" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+          <circle cx="20" cy="21" r="4.5" fill="#FFB703">
+            <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="1.6s" repeatCount="indefinite" />
+          </circle>
+          <text x="36" y="18" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Escudo Anti-Phishing Híbrido (XAI)</text>
+          <text x="36" y="33" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">FeatureUnion TF-IDF + Auditoría URL Regex</text>
+          <rect x="445" y="8" width="140" height="26" rx="5" fill="#060913" stroke="#FFB703" stroke-width="1" />
+          <text x="515" y="25" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#FFB703">STANDBY · Cloud Sleep</text>
         </g>
         
 
-  <text x="660" y="82" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E2E8F0">🧠 MÉTRICAS DE INGENIERÍA</text>
+  <text x="660" y="66" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#E2E8F0">🧠 MÉTRICAS DE INGENIERÍA</text>
 
-  <rect x="660" y="104" width="150" height="96" rx="8" fill="#0F172A" stroke="#00F5D4" stroke-width="1" />
-  <text x="735" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="800" fill="#00F5D4">494,021</text>
-  <text x="735" y="174" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">FLUJOS TCP/IP NIDS</text>
+  <rect x="660" y="86" width="150" height="106" rx="8" fill="#0F172A" stroke="#00F5D4" stroke-width="1" />
+  <text x="735" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#00F5D4">YOLOv8</text>
+  <text x="735" y="156" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#00F5D4">+ ByteTrack</text>
+  <text x="735" y="176" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">VISIÓN ARTIFICIAL</text>
 
-  <rect x="822" y="104" width="148" height="96" rx="8" fill="#0F172A" stroke="#9B5DE5" stroke-width="1" />
-  <text x="896" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="800" fill="#9B5DE5">384D</text>
-  <text x="896" y="174" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">VECTORES TRANSFORMER</text>
+  <rect x="822" y="86" width="148" height="106" rx="8" fill="#0F172A" stroke="#9B5DE5" stroke-width="1" />
+  <text x="896" y="130" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#9B5DE5">494K</text>
+  <text x="896" y="156" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#9B5DE5">Flujos TCP/IP</text>
+  <text x="896" y="176" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">NIDS SOC FORENSE</text>
 
-  <rect x="660" y="214" width="150" height="96" rx="8" fill="#0F172A" stroke="#00BBF9" stroke-width="1" />
-  <text x="735" y="258" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="800" fill="#00BBF9">10 S.M.A.R.T.</text>
-  <text x="735" y="284" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">SENSORES AIOPS CPD</text>
+  <rect x="660" y="202" width="150" height="106" rx="8" fill="#0F172A" stroke="#00BBF9" stroke-width="1" />
+  <text x="735" y="246" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#00BBF9">384D</text>
+  <text x="735" y="272" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#00BBF9">Transformers</text>
+  <text x="735" y="292" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">BÚSQUEDA SEMÁNTICA</text>
 
-  <rect x="822" y="214" width="148" height="96" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
-  <text x="896" y="258" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="800" fill="#F8FAFC">4 / 4</text>
-  <text x="896" y="284" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">MODELOS XAI ACTIVOS</text>
+  <rect x="822" y="202" width="148" height="106" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+  <text x="896" y="246" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">5 / 5</text>
+  <text x="896" y="272" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Sistemas</text>
+  <text x="896" y="292" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">EN PRODUCCIÓN</text>
 </svg>

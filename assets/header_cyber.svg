@@ -27,7 +27,7 @@
     </filter>
     <style>
       .title { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 800; font-size: 48px; letter-spacing: 5px; fill: #FFFFFF; }
-      .sub { font-family: 'Consolas', 'Courier New', monospace; font-size: 15px; fill: #00F5D4; letter-spacing: 2px; }
+      .sub { font-family: 'Consolas', 'Courier New', monospace; font-size: 14px; fill: #00F5D4; letter-spacing: 1.5px; }
       .tag { font-family: 'Consolas', 'Courier New', monospace; font-size: 12px; fill: #94A3B8; }
       @keyframes scanMove {
         0% { transform: translateY(-40px); }
@@ -58,9 +58,9 @@
   <circle class="node" cx="925" cy="120" r="5" fill="#9B5DE5" filter="url(#neonGlow)" />
   <line x1="845" y1="120" x2="918" y2="120" stroke="#9B5DE5" stroke-width="1" stroke-dasharray="4 4" opacity="0.6" />
 
-  <text x="500" y="54" text-anchor="middle" class="tag">[ SYSTEM :: AI_SECURITY_&_INFRASTRUCTURE_CENTER // SMR_NETWORKING ]</text>
+  <text x="500" y="54" text-anchor="middle" class="tag">[ SYSTEM :: COMPUTER_VISION_&_AI_SECURITY_CENTER // SMR ]</text>
   <text x="500" y="122" text-anchor="middle" class="title" filter="url(#neonGlow)">HUGOOOGARC</text>
-  <line x1="250" y1="142" x2="750" y2="142" stroke="url(#cyanGrad)" stroke-width="2" />
-  <text x="500" y="174" text-anchor="middle" class="sub">CYBERSECURITY • APPLIED MACHINE LEARNING • AIOPS INFRASTRUCTURE</text>
-  <text x="500" y="204" text-anchor="middle" class="tag">NIDS Forensics  |  AIOps S.M.A.R.T.  |  Transformers 384D  |  Explainable AI (XAI)</text>
+  <line x1="220" y1="142" x2="780" y2="142" stroke="url(#cyanGrad)" stroke-width="2" />
+  <text x="500" y="174" text-anchor="middle" class="sub">COMPUTER VISION • CYBERSECURITY • APPLIED MACHINE LEARNING</text>
+  <text x="500" y="204" text-anchor="middle" class="tag">YOLOv8 Spatial AI  |  NIDS Forensics  |  AIOps S.M.A.R.T.  |  Transformers 384D</text>
 </svg>
