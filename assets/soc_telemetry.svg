@@ -6,7 +6,7 @@
   <circle cx="44" cy="21" r="5" fill="#FFBD2E" />
   <circle cx="64" cy="21" r="5" fill="#27C93F" />
   <text x="90" y="26" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#00F5D4">SOC-TELEMETRY // LIVE PRODUCTION MONITOR (5 NODES)</text>
-  <text x="970" y="26" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#64748B">LAST SCAN: 2026-12-04 07:37 UTC</text>
+  <text x="970" y="26" text-anchor="end" font-family="Consolas, monospace" font-size="11" fill="#64748B">LAST SCAN: 2026-12-04 20:28 UTC</text>
 
   <text x="32" y="66" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#E2E8F0">📡 SERVICIOS DE IA EN PRODUCCIÓN (STREAMLIT CLOUD)</text>
   
